@@ -1,0 +1,11 @@
+{
+  "_id": ObjectId("unique_id"),
+  "name": "Banana",
+  "calories": 105,
+  "proteinGrams": 1.3,
+  "carbsGrams": 27,
+  "fatGrams": 0.3,
+  "servingSize": "1 medium",
+  "category": "Fruit",
+  "createdAt": ISODate("2025-09-27T12:00:00Z")
+}

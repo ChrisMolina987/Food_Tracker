@@ -1,0 +1,12 @@
+{
+  "_id": ObjectId("unique_id"),
+  "username": "john_doe",
+  "email": "john@example.com",
+  "passwordHash": "hashed_password",
+  "createdAt": ISODate("2025-09-27T12:00:00Z"),
+  "profile": {
+    "age": 30,
+    "heightCm": 175,
+    "weightKg": 70
+  }
+}
